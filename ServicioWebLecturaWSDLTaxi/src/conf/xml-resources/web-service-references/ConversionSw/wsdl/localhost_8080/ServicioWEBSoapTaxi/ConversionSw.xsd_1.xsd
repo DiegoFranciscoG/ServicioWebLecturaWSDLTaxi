@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?><!-- Published by JAX-WS RI (http://jax-ws.java.net). RI's version is Metro/2.3.1-b419 (branches/2.3.1.x-7937; 2014-08-04T08:11:03+0000) JAXWS-RI/2.2.10-b140803.1500 JAXWS-API/2.2.11 JAXB-RI/2.2.10-b140802.1033 JAXB-API/2.2.12-b140109.1041 svn-revision#unknown. --><xs:schema xmlns:tns="http://sw/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" targetNamespace="http://sw/">
+
+<xs:element name="obtenerGananciaChofer" type="tns:obtenerGananciaChofer"/>
+
+<xs:element name="obtenerGananciaChoferResponse" type="tns:obtenerGananciaChoferResponse"/>
+
+<xs:element name="obtenerGananciaPropietario" type="tns:obtenerGananciaPropietario"/>
+
+<xs:element name="obtenerGananciaPropietarioResponse" type="tns:obtenerGananciaPropietarioResponse"/>
+
+<xs:element name="obtenerIngresosPorJornada" type="tns:obtenerIngresosPorJornada"/>
+
+<xs:element name="obtenerIngresosPorJornadaResponse" type="tns:obtenerIngresosPorJornadaResponse"/>
+
+<xs:element name="obtenerMejorChofer" type="tns:obtenerMejorChofer"/>
+
+<xs:element name="obtenerMejorChoferResponse" type="tns:obtenerMejorChoferResponse"/>
+
+<xs:element name="obtenerTaxiMasRentable" type="tns:obtenerTaxiMasRentable"/>
+
+<xs:element name="obtenerTaxiMasRentableResponse" type="tns:obtenerTaxiMasRentableResponse"/>
+
+<xs:element name="obtenerTotalCarrerasPorTaxi" type="tns:obtenerTotalCarrerasPorTaxi"/>
+
+<xs:element name="obtenerTotalCarrerasPorTaxiResponse" type="tns:obtenerTotalCarrerasPorTaxiResponse"/>
+
+<xs:element name="obtenerTotalRecaudadoTaxi" type="tns:obtenerTotalRecaudadoTaxi"/>
+
+<xs:element name="obtenerTotalRecaudadoTaxiResponse" type="tns:obtenerTotalRecaudadoTaxiResponse"/>
+
+<xs:complexType name="obtenerIngresosPorJornada">
+<xs:sequence>
+<xs:element name="placa" type="xs:string" minOccurs="0"/>
+<xs:element name="jornada" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerIngresosPorJornadaResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerMejorChofer">
+<xs:sequence>
+<xs:element name="cedulaPropietario" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerMejorChoferResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerTotalCarrerasPorTaxi">
+<xs:sequence>
+<xs:element name="placa" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerTotalCarrerasPorTaxiResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerTaxiMasRentable">
+<xs:sequence>
+<xs:element name="cedulaPropietario" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerTaxiMasRentableResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerGananciaPropietario">
+<xs:sequence>
+<xs:element name="cedula" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerGananciaPropietarioResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerTotalRecaudadoTaxi">
+<xs:sequence>
+<xs:element name="placa" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerTotalRecaudadoTaxiResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerGananciaChofer">
+<xs:sequence>
+<xs:element name="cedulaChofer" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="obtenerGananciaChoferResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+</xs:schema>
